@@ -1,17 +1,15 @@
 [project]
 name = "pinetext"
-version = "0.4.1"
+version = "0.4.2"
 description = "PineText"
 readme = "README.md"
 license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.13"
 dependencies = [
-    "pinecone>=10.0.0",
-    "pydantic-settings>=2.15.0",
-    "typer>=0.27.0",
-]
-classifiers = [
-    "License :: OSI Approved :: MIT License",
+    "pinecone>=11.0.0",
+    "pydantic-settings>=2.16.0",
+    "typer>=0.29.0",
 ]
 
 [project.scripts]
@@ -19,9 +17,9 @@ pinetext = "pinetext.cli:app"
 
 [project.optional-dependencies]
 observability = [
-    "opentelemetry-proto>=1.44.0",
-    "wandb>=0.30.0",
-    "weave>=0.53.0",
+    "opentelemetry-proto>=1.46.0",
+    "wandb>=0.31.0",
+    "weave>=0.54.0",
 ]
 
 [build-system]
@@ -34,7 +32,7 @@ dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.17.0",
-    "ty>=0.0.103",
+    "ty>=1.5.0",
 ]
 
 [tool.ty.analysis]
